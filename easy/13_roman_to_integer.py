@@ -1,3 +1,17 @@
+"""
+Title: Roman to Integer
+Difficulty: Easy
+In a nutshell: Convert a Roman numeral string into an integer.
+
+Approach:
+Loop left-to-right and compare each symbol with the next.
+If the current value is smaller than the next, subtract it (subtractive rule).
+Otherwise, add it.
+
+Time Complexity: O(n)
+Space Complexity: O(1)
+"""
+
 class Solution:
     def romanToInt(self, s: str) -> int:
         # Dictionary of Roman numerals and their integer values
